@@ -13,4 +13,4 @@ Relevante Pakete:
 - ReCharts
 
 Das Projekt wurde mit next-create-app erstellt und enthält noch einige der Boilerplate-Konfigurationen.
-
+Es wurde yarn für die Paketverwaltung genutzt, aber sollte auch problemlos mit npm installierbar und ausführbar sein.
