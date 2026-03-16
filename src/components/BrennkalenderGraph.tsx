@@ -181,7 +181,7 @@ export function BrennkalenderGraph({ data, title = 'Brennkalender vs. Steuerung'
       />
       <Divider />
       <CardContent sx={{ height: '100%' }}>
-        <Box sx={{ display: 'flex', justifyContent: 'center', mb: 2, gap: 4, flexWrap: 'wrap' }}>
+        <Box sx={{ display: 'flex', justifyContent: 'center', mb: 2, gap: 4, flexWrap: 'wrap', alignItems: 'center' }}>
           <FormControl component='fieldset'>
             <FormLabel component='legend' sx={{ textAlign: 'center' }}>
               Aggregation
