@@ -1,36 +1,16 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Brennkalender-Graph
 
-## Getting Started
+Die Anwendung beruht auf einem React+NextJS Stack und baut einen Graph für Brennzeiten, lose basierend auf dem CSV Input in `burningCalendar_output.csv`. Die Daten wurden ergänzt um einen "geplanten" Wert als Kontrast zu der gegebenen tatsächlichen Brennzeit, in einem Bereich von +/- 25 Minuten. Außerdem wurden die Daten um einige weitere Jahre ergänzt, um Daten für die Jahres-Aggregation zu erhalten.
 
-First, run the development server:
+Es ist ein interaktiver Graph auf Basis von ReCharts, mit einer automatischen Anzeige der Differenz zwischen geplanter und tatsächlicher Brennzeit. Optional könnte es ausgebaut werden, um die Differenz direkt als dritten Balken im Diagramm zu zeigen.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Über eine einfache Bedienoberfläche ist es möglich die Granularität (Tag/Monat/Jahr) einzustellen, die Anzahl der Datenpunkte im Diagramm zu beschränken und ein Start-Datum zu wählen, um einen Zeitraum von Interesse zu betrachten.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Relevante Pakete:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- NextJS
+- MaterialUI
+- ReCharts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Das Projekt wurde mit next-create-app erstellt und enthält noch einige der Boilerplate-Konfigurationen.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
